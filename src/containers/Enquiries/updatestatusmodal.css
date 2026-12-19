@@ -1,0 +1,366 @@
+/* src/components/update-status-modal.css */
+
+/* OVERLAY */
+.update-status-overlay-dash {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+/* MODAL */
+.update-status-modal-dash {
+  width: 100%;
+  max-width: 600px;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  max-height: 95vh; /* Added - max height relative to viewport */
+  display: flex;
+  flex-direction: column;
+  font-family: 'Lato', sans-serif;
+  animation: modalFadeDash 0.25s ease;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+/* ANIMATION */
+@keyframes modalFadeDash {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* HEADER - Fixed */
+.update-status-header-dash {
+  padding: 20px 24px;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  flex-shrink: 0; /* Prevent header from shrinking */
+}
+
+.update-status-header-dash h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+.close-update-modal-dash {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #888;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-update-modal-dash:hover {
+  background: #f7f7f7;
+  color: #333;
+}
+
+/* BODY - Scrollable */
+.update-status-body-dash {
+  padding: 24px;
+  background: white;
+  overflow-y: auto; /* Enable scrolling */
+  flex: 1; /* Take remaining space */
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for body */
+.update-status-body-dash::-webkit-scrollbar {
+  width: 6px;
+}
+
+.update-status-body-dash::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.update-status-body-dash::-webkit-scrollbar-thumb {
+  background: #c7a89b;
+  border-radius: 10px;
+}
+
+.update-status-body-dash::-webkit-scrollbar-thumb:hover {
+  background: #8b3d22;
+}
+
+.status-label-dash {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #555;
+  letter-spacing: 0.3px;
+}
+
+/* STATUS OPTIONS */
+.status-options-wrapper-dash {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.status-option-card-dash {
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.status-option-card-dash:hover {
+  border-color: #8b3d22;
+  background: #faf7fc;
+  transform: translateX(3px);
+}
+
+.active-status-option-dash {
+  border-color: #8b3d22;
+  background: #faf7fc;
+  box-shadow: 0 2px 8px rgba(139, 61, 34, 0.1);
+}
+
+.status-radio-content-dash {
+  display: flex;
+  gap: 14px;
+  flex: 1;
+}
+
+/* CUSTOM RADIO BUTTON */
+.status-radio-dash {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #d2d2d2;
+  margin-top: 2px;
+  position: relative;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.active-status-option-dash .status-radio-dash {
+  border-color: #8b3d22;
+}
+
+.status-radio-inner-dash {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  animation: radioPop 0.2s ease;
+}
+
+@keyframes radioPop {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+.status-option-card-dash h3 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.status-option-card-dash p {
+  font-size: 12px;
+  color: #888;
+  line-height: 1.5;
+}
+
+.current-badge-dash {
+  background: #fff1d6;
+  color: #ff9800;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+  margin-left: 10px;
+}
+
+/* ADMIN NOTE */
+.admin-note-wrapper-dash {
+  margin-bottom: 20px;
+}
+
+.admin-note-wrapper-dash h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.admin-note-wrapper-dash textarea {
+  width: 100%;
+  height: 100px;
+  border-radius: 10px;
+  border: 1px solid #e5e5e5;
+  resize: vertical;
+  padding: 12px;
+  outline: none;
+  font-size: 14px;
+  font-family: 'Lato', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.admin-note-wrapper-dash textarea:focus {
+  border-color: #8b3d22;
+  box-shadow: 0 0 0 3px rgba(139, 61, 34, 0.1);
+}
+
+.admin-note-wrapper-dash textarea::placeholder {
+  color: #bbb;
+}
+
+/* CHECKBOX */
+.notify-checkbox-row-dash {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  margin-bottom: 0;
+}
+
+.notify-checkbox-row-dash input {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #8b3d22;
+}
+
+.notify-checkbox-row-dash span {
+  font-size: 13px;
+  color: #555;
+  font-weight: 500;
+}
+
+/* FOOTER - Fixed */
+.update-status-footer-dash {
+  padding: 20px 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-shrink: 0; /* Prevent footer from shrinking */
+}
+
+.cancel-status-btn-dash,
+.update-status-btn-dash {
+  height: 42px;
+  padding: 0 22px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.cancel-status-btn-dash {
+  background: white;
+  border: 1px solid #e5e5e5;
+  color: #666;
+}
+
+.cancel-status-btn-dash:hover {
+  background: #f7f7f7;
+  border-color: #8b3d22;
+  transform: translateY(-2px);
+}
+
+.update-status-btn-dash {
+  background: #8b3d22;
+  color: white;
+}
+
+.update-status-btn-dash:hover {
+  background: #6b2e18;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(139, 61, 34, 0.3);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .update-status-overlay-dash {
+    padding: 15px;
+    align-items: flex-end;
+  }
+  
+  .update-status-modal-dash {
+    max-width: 100%;
+    max-height: 90vh;
+    border-radius: 16px 16px 0 0;
+    animation: modalSlideUp 0.3s ease;
+  }
+  
+  @keyframes modalSlideUp {
+    from {
+      transform: translateY(100%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+  
+  .status-option-card-dash {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .current-badge-dash {
+    align-self: flex-start;
+  }
+  
+  .update-status-footer-dash {
+    flex-direction: column;
+    padding: 16px 20px;
+  }
+  
+  .cancel-status-btn-dash,
+  .update-status-btn-dash {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .update-status-header-dash h2 {
+    font-size: 20px;
+  }
+  
+  .update-status-body-dash {
+    padding: 20px;
+  }
+}

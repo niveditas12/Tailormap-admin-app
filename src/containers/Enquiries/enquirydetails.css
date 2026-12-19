@@ -1,0 +1,428 @@
+/* src/pages/enquiry-details.css */
+
+/* TOPBAR */
+.enquiry-details-topbar-dash {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.enquiry-details-left-dash {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.back-row-dash {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #777;
+  cursor: pointer;
+  width: fit-content;
+  transition: all 0.3s ease;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: white;
+  border: 1px solid #e5e5e5;
+}
+
+.back-row-dash:hover {
+  color: #8b3d22;
+  border-color: #8b3d22;
+  transform: translateX(-5px);
+}
+
+.enquiry-title-row-dash {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.enquiry-title-row-dash h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+.enquiry-date-text {
+  color: #888;
+  font-size: 14px;
+  font-family: 'Lato', sans-serif;
+}
+
+/* STATUS BADGE */
+.status-badge-dash {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.pending-badge-dash {
+  background: #fff1d6;
+  color: #ff9800;
+}
+
+.responded-status-dash {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.closed-status-dash {
+  background: #efefef;
+  color: #777;
+}
+
+/* TOP ACTIONS */
+.enquiry-top-actions-dash {
+  display: flex;
+  gap: 12px;
+}
+
+.delete-btn-dash,
+.edit-status-btn-dash {
+  height: 42px;
+  padding: 0 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-family: 'Lato', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.delete-btn-dash {
+  background: white;
+  border: 1px solid #ffd3d3;
+  color: #e53935;
+}
+
+.delete-btn-dash:hover {
+  background: #e53935;
+  color: white;
+  border-color: #e53935;
+  transform: translateY(-2px);
+}
+
+.edit-status-btn-dash {
+  background: #8b3d22;
+  color: white;
+  border: none;
+}
+
+.edit-status-btn-dash:hover {
+  background: #6b2e18;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(139, 61, 34, 0.3);
+}
+
+/* GRID */
+.enquiry-details-grid-dash {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.enquiry-left-section-dash,
+.enquiry-right-section-dash {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* WHITE BOX CARD */
+.white-box-dash {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #ececec;
+  padding: 24px;
+  transition: all 0.3s ease;
+}
+
+.white-box-dash:hover {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.white-box-dash h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* DETAIL GROUPS */
+.detail-group-dash {
+  margin-bottom: 24px;
+}
+
+.detail-group-dash:last-child {
+  margin-bottom: 0;
+}
+
+.detail-group-dash h5 {
+  font-size: 11px;
+  color: #999;
+  margin-bottom: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.detail-group-dash p {
+  color: #555;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.description-text-dash {
+  line-height: 1.8;
+}
+
+.budget-date-grid-dash {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+/* ATTACHMENTS */
+.attachments-row-dash {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.attachment-box-dash {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f3e8ff 0%, #e8ddf5 100%);
+  border: 1px solid #ece3f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.attachment-box-dash:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.attachment-box-dash span {
+  font-size: 12px;
+  color: #8b3d22;
+  font-weight: 500;
+}
+
+/* TIMELINE */
+.timeline-wrapper-dash {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.timeline-item-dash {
+  display: flex;
+  gap: 14px;
+}
+
+.timeline-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.orange-icon-dash {
+  background: #ff9800;
+  color: white;
+}
+
+.brown-icon-dash {
+  background: #8b3d22;
+  color: white;
+}
+
+.timeline-item-dash h4 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.timeline-item-dash p {
+  color: #888;
+  font-size: 12px;
+  font-family: 'Lato', sans-serif;
+}
+
+/* PROFILE BOX */
+.profile-box-dashs {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.profile-box-dashs img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #8b3d22;
+  padding: 2px;
+}
+
+.profile-box-dashs h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.profile-box-dashs p {
+  color: #888;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+/* CONTACT LIST */
+.contact-list-dash {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-list-dash div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #555;
+  font-size: 13px;
+  font-family: 'Lato', sans-serif;
+}
+
+.rating-row-dash {
+  padding-top: 5px;
+  border-top: 1px solid #f1f1f1;
+  margin-top: 5px;
+}
+
+.rating-row-dash span {
+  color: #f6b100;
+  font-weight: 600;
+}
+
+/* VIEW VENDOR BUTTON */
+.view-vendor-btn-dash {
+  width: 100%;
+  margin-top: 20px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid #e5e5e5;
+  background: white;
+  color: #8b3d22;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Lato', sans-serif;
+}
+
+.view-vendor-btn-dash:hover {
+  background: #8b3d22;
+  color: white;
+  border-color: #8b3d22;
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .enquiry-details-grid-dash {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .enquiry-details-topbar-dash {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .enquiry-top-actions-dash {
+    width: 100%;
+  }
+  
+  .delete-btn-dash,
+  .edit-status-btn-dash {
+    flex: 1;
+    justify-content: center;
+  }
+  
+  .budget-date-grid-dash {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .enquiry-title-row-dash h2 {
+    font-size: 22px;
+  }
+  
+  .white-box-dash {
+    padding: 18px;
+  }
+  
+  .attachment-box-dash {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+@media (max-width: 480px) {
+  .enquiry-title-row-dash {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .profile-box-dashs {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .profile-box-dashs img {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .contact-list-dash div {
+    font-size: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .attachment-box-dash {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .timeline-item-dash h4 {
+    font-size: 13px;
+  }
+}

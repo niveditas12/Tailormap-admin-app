@@ -1,0 +1,309 @@
+/* src/pages/edit-customer-profile.css */
+
+/* EDIT CUSTOMER PAGE */
+.edit-customer-page-dash {
+  width: 100%;
+}
+
+/* BACK BUTTON */
+.edit-back-row-dash {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #777;
+  margin-bottom: 25px;
+  cursor: pointer;
+  width: fit-content;
+  transition: all 0.3s ease;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: white;
+  border: 1px solid #e5e5e5;
+}
+
+.edit-back-row-dash:hover {
+  color: #89361c;
+  border-color: #89361c;
+}
+
+/* TITLE */
+.edit-customer-heading-dash {
+  font-size: 32px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 25px;
+  letter-spacing: -0.5px;
+  font-family: 'Lato', sans-serif;
+}
+
+/* CARD */
+.edit-customer-card-dash {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #ececec;
+  padding: 28px;
+  transition: all 0.3s ease;
+}
+
+.edit-customer-card-dash:hover {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* PROFILE SECTION */
+.edit-profile-top-dash {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #f1f1f1;
+  margin-bottom: 30px;
+}
+
+.edit-profile-img-dash {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #89361c;
+  padding: 3px;
+}
+
+.profile-btn-row-dash {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.change-photo-btn-dash,
+.remove-photo-btn-dash {
+  height: 40px;
+  padding: 0 18px;
+  border-radius: 10px;
+  border: 1px solid #e5e5e5;
+  background: white;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.change-photo-btn-dash:hover {
+  background: #f7f7f7;
+  border-color: #89361c;
+}
+
+.remove-photo-btn-dash {
+  color: #e53935;
+  border-color: #ffd3d3;
+}
+
+.remove-photo-btn-dash:hover {
+  background: #e53935;
+  color: white;
+  border-color: #e53935;
+}
+
+.photo-note-dash {
+  color: #999;
+  font-size: 12px;
+  font-family: 'Lato', sans-serif;
+}
+
+/* FORM GRID */
+.edit-form-grid-dash {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-bottom: 24px;
+}
+
+.form-group-dash {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group-dash label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 8px;
+  font-family: 'Lato', sans-serif;
+  letter-spacing: 0.3px;
+}
+
+.form-group-dash input,
+.form-group-dash select,
+.form-group-dash textarea {
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+  font-family: 'Lato', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.form-group-dash input:focus,
+.form-group-dash select:focus,
+.form-group-dash textarea:focus {
+  border-color: #89361c;
+  box-shadow: 0 0 0 3px rgba(139, 61, 34, 0.1);
+}
+
+.form-group-dash input:hover,
+.form-group-dash select:hover,
+.form-group-dash textarea:hover {
+  border-color: #89361c;
+}
+
+.form-group-dash textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.full-width-dash {
+  grid-column: span 2;
+  margin-bottom: 10px;
+}
+
+/* ACTION BUTTONS */
+.edit-action-row-dash {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  padding-top: 24px;
+  border-top: 1px solid #f1f1f1;
+  margin-top: 10px;
+}
+
+.cancel-btn-dash,
+.save-btn-dash {
+  height: 44px;
+  padding: 0 24px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-family: 'Lato', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.cancel-btn-dash {
+  background: #f2f2f2;
+  color: #555;
+}
+
+.cancel-btn-dash:hover {
+  background: #e5e5e5;
+  transform: translateY(-2px);
+}
+
+.save-btn-dash {
+  background: #89361c;
+  color: white;
+}
+
+.save-btn-dash:hover {
+  background: #89361c;
+  box-shadow: 0 5px 15px rgba(139, 61, 34, 0.3);
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .edit-customer-card-dash {
+    padding: 24px;
+  }
+  
+  .edit-form-grid-dash {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .edit-customer-heading-dash {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  
+  .edit-customer-card-dash {
+    padding: 20px;
+  }
+  
+  .edit-profile-top-dash {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+  }
+  
+  .profile-btn-row-dash {
+    justify-content: center;
+  }
+  
+  .edit-form-grid-dash {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .full-width-dash {
+    grid-column: span 1;
+  }
+  
+  .edit-action-row-dash {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .cancel-btn-dash,
+  .save-btn-dash {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .edit-back-row-dash {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .edit-customer-heading-dash {
+    font-size: 24px;
+  }
+  
+  .edit-customer-card-dash {
+    padding: 16px;
+  }
+  
+  .edit-profile-img-dash {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .change-photo-btn-dash,
+  .remove-photo-btn-dash {
+    padding: 0 14px;
+    font-size: 13px;
+  }
+  
+  .form-group-dash input,
+  .form-group-dash select,
+  .form-group-dash textarea {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+  
+  .cancel-btn-dash,
+  .save-btn-dash {
+    height: 40px;
+    padding: 0 20px;
+  }
+}

@@ -1,0 +1,341 @@
+/* ============================================ */
+/* INTEGRATION TAB CSS */
+/* ============================================ */
+
+.integration-main-wrapper {
+  width: 100%;
+}
+
+/* WHITE BOX */
+
+.integration-white-box {
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 14px;
+  margin-bottom: 24px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.integration-white-box:hover {
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+}
+
+/* HEADER */
+
+.integration-header {
+  padding: 20px 24px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.integration-flex-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.integration-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #2d2d2d;
+}
+
+.integration-header p {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #9a9a9a;
+  line-height: 1.5;
+  font-family: "Lato", sans-serif;
+}
+
+/* BUTTONS */
+
+.integration-generate-btn,
+.integration-save-btn {
+  height: 38px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 8px;
+  background: #8b3d22;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-family: "Lato", sans-serif;
+}
+
+.integration-generate-btn:hover,
+.integration-save-btn:hover {
+  background: #6f2f19;
+}
+
+.integration-test-btn {
+  height: 38px;
+  padding: 0 18px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  color: #555;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* API LIST */
+
+.integration-key-list {
+  padding: 0 24px;
+}
+
+.integration-key-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.integration-key-item:last-child {
+  border-bottom: none;
+}
+
+.integration-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.integration-title-row h5 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: #333;
+}
+
+.integration-badge {
+  background: #28c76f;
+  color: #fff;
+  font-size: 10px;
+  padding: 3px 8px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.integration-key-content h6 {
+  margin-top: 10px;
+  margin-bottom: 8px;
+  font-size: 12px;
+  color: #777;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.integration-key-content p {
+  font-size: 11px;
+  color: #aaa;
+  margin: 0;
+}
+
+/* ACTIONS */
+
+.integration-key-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.integration-icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid #ececec;
+  background: #fff;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.integration-icon-btn:hover {
+  background: #f7f7f7;
+}
+
+.integration-delete-btn {
+  color: #e53935;
+}
+
+/* CONTENT */
+
+.integration-content-wrapper {
+  padding: 24px;
+}
+
+/* TOGGLE */
+
+.integration-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #f1f1f1;
+  margin-bottom: 24px;
+}
+
+.integration-toggle-row h5 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: #333;
+}
+
+.integration-toggle-row p {
+  margin-top: 5px;
+  font-size: 11px;
+  color: #a0a0a0;
+}
+
+/* TOGGLE SWITCH */
+
+.integration-toggle-switch {
+  width: 42px;
+  height: 22px;
+  background: #d8d8d8;
+  border-radius: 50px;
+  position: relative;
+  cursor: pointer;
+  transition: 0.3s ease;
+  flex-shrink: 0;
+}
+
+.integration-toggle-circle {
+  width: 16px;
+  height: 16px;
+  background: #fff;
+  border-radius: 50%;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  transition: 0.3s ease;
+}
+
+.integration-toggle-active {
+  background: #8b3d22;
+}
+
+.integration-toggle-active .integration-toggle-circle {
+  left: 23px;
+}
+
+/* INPUT */
+
+.integration-input-group {
+  margin-bottom: 20px;
+}
+
+.integration-input-group:last-child {
+  margin-bottom: 0;
+}
+
+.integration-input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #444;
+}
+
+.integration-input-group input,
+.integration-input-group select {
+  width: 100%;
+  height: 42px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 0 14px;
+  font-size: 13px;
+  color: #444;
+  background: #fff;
+  transition: 0.3s ease;
+  font-family: "Lato", sans-serif;
+}
+
+.integration-input-group input:focus,
+.integration-input-group select:focus {
+  outline: none;
+  border-color: #8b3d22;
+  box-shadow: 0 0 0 3px rgba(139, 61, 34, 0.08);
+}
+
+/* SECRET */
+
+.integration-secret-row {
+  display: flex;
+  gap: 10px;
+}
+
+.integration-regenerate-btn {
+  min-width: 120px;
+  border: 1px solid #e5e5e5;
+  background: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* FOOTER */
+
+.integration-footer {
+  padding: 18px 24px;
+  background: #f7f2fa;
+  border-top: 1px solid #ececec;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.integration-footer-between {
+  justify-content: space-between;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .integration-key-item,
+  .integration-toggle-row,
+  .integration-secret-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .integration-footer-between {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .integration-test-btn,
+  .integration-save-btn,
+  .integration-regenerate-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .integration-header {
+    padding: 16px;
+  }
+
+  .integration-key-list {
+    padding: 0 16px;
+  }
+
+  .integration-content-wrapper {
+    padding: 16px;
+  }
+
+  .integration-footer {
+    padding: 16px;
+  }
+}
